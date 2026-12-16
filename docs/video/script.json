@@ -1,0 +1,37 @@
+{
+  "topic": "jena-mcp — the connector serves its packaged content",
+  "voice": "af_heart",
+  "speed": 165,
+  "sentences": [
+    {
+      "beat": "hook",
+      "source": "README.md",
+      "text": "Auto-generated — do not edit between the markers below."
+    },
+    {
+      "beat": "framing",
+      "source": "README.md",
+      "text": "jena-mcp serves its domain over MCP as an agent-connector-sdk connector."
+    },
+    {
+      "beat": "connect",
+      "source": "README.md",
+      "text": "Scion SDK core dependency (medulla[full])."
+    },
+    {
+      "beat": "start",
+      "source": "README.md",
+      "text": "Every variable the server reads, grouped by purpose."
+    },
+    {
+      "beat": "tools",
+      "source": "README.md",
+      "text": "Runtime references require an alias-aware launcher such as Arbora."
+    },
+    {
+      "beat": "tools",
+      "source": "README.md",
+      "text": "CIDR policy through the operator-owned deployment profile."
+    }
+  ]
+}
