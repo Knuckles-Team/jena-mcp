@@ -12,3 +12,4 @@ Each task line reads `- [ ] T001 [P] [US1] <ID>-R012.4 description`. Order is pr
 - [ ] T006 [US1] CONN-JENA-MCP-CONNECTOR-CONTENT-R006 Knowledge engineer agent: query and curate RDF graphs.
 - [ ] T007 [US1] CONN-JENA-MCP-CONNECTOR-CONTENT-R007 Jena operator agent.
 - [ ] T008 [US1] CONN-JENA-MCP-CONNECTOR-CONTENT-R008 Triplestore administrator agent: keep Fuseki healthy and its datasets provisioned, backed up and compacted.
+- [ ] T009 [US1] CONN-JENA-MCP-CONNECTOR-CONTENT-R009 The connector declares what it provides to the core.

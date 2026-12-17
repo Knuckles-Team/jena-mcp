@@ -10,6 +10,7 @@ Governing spec: [spec.md](spec.md).
 | T-004 | `CONN-JENA-MCP-CONNECTOR-CONTENT-R006` | `tests/test_agent_rows.py` | The prompt `jena-mcp-knowledge-engineer` has exactly one row and the row names only tools the prompt holds. |
 | T-005 | `CONN-JENA-MCP-CONNECTOR-CONTENT-R007` | `tests/test_agent_rows.py` | The prompt `jena-mcp-operator` has exactly one row and the row names only tools the prompt holds. |
 | T-006 | `CONN-JENA-MCP-CONNECTOR-CONTENT-R008` | `tests/test_agent_rows.py` | The prompt `jena-mcp-triplestore-administrator` has exactly one row and the row names only tools the prompt holds. |
+| T-007 | `CONN-JENA-MCP-CONNECTOR-CONTENT-R009` | `tests/test_connector_declaration.py::test_the_declaration_names_only_what_the_connector_serves` | Test: every named tool and parameter is served. |
 
 ## Row test entries
 
@@ -23,3 +24,4 @@ Governing spec: [spec.md](spec.md).
 |---|---|---|---|---|---|---|---|---|
 | `CONN-JENA-MCP-CONNECTOR-CONTENT-R003` | n/a: the row reads a manifest and the installed distribution, it takes no input | n/a: the dependency set is fixed by pyproject.toml | n/a: resolution is single-threaded at build time | n/a: an unsatisfied requirement fails the bound test whole | n/a: reading them is a pure read | n/a: no I/O beyond the local files | n/a: the row holds no credential | `CONN-JENA-MCP-CONNECTOR-CONTENT-R003` (the bound test fails when the installed scion-sdk leaves a declared range) |
 | `CONN-JENA-MCP-CONNECTOR-CONTENT-R004` | `CONN-JENA-MCP-CONNECTOR-CONTENT-R004` (a malformed aggregator re-export refuses at the reader, naming the module and the line). | `CONN-JENA-MCP-CONNECTOR-CONTENT-R004` (the reader follows the aggregator's in-package imports; without the reachable modules it reads nothing rather than a partial surface). | n/a: the audit reads the package offline and holds no shared state. | n/a: the audit reads every reachable module in one run and reports all gaps at once. | n/a: the read is deterministic over the package content. | n/a: the read sets no limit and walks the package only. | n/a: the audit reads the package and holds no credentials. | n/a: the re-export is a module shape inside the package; a rollback restores the single-module declaration file. |
+| `CONN-JENA-MCP-CONNECTOR-CONTENT-R005` | n/a: the declaration is authored code | n/a: it needs only the SDK | n/a: read once at start | n/a: built whole | n/a: deterministic | n/a: bounded | n/a: it gates certification only | n/a: older SDKs never import the module |
