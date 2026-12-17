@@ -13,3 +13,4 @@ Each task line reads `- [ ] T001 [P] [US1] <ID>-R012.4 description`. Order is pr
 - [ ] T007 [US1] CONN-JENA-MCP-CONNECTOR-CONTENT-R007 Jena operator agent.
 - [ ] T008 [US1] CONN-JENA-MCP-CONNECTOR-CONTENT-R008 Triplestore administrator agent: keep Fuseki healthy and its datasets provisioned, backed up and compacted.
 - [ ] T009 [US1] CONN-JENA-MCP-CONNECTOR-CONTENT-R009 The connector declares what it provides to the core.
+- [ ] T010 [US1] CONN-JENA-MCP-CONNECTOR-CONTENT-R010 Every hand-written tool states its effect: read, write or destructive.
