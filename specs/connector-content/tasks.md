@@ -8,3 +8,7 @@ Each task line reads `- [ ] T001 [P] [US1] <ID>-R012.4 description`. Order is pr
 - [x] T002 [US1] CONN-JENA-MCP-CONNECTOR-CONTENT-R002 The pack extends only the core ontology.
 - [x] T003 [US1] CONN-JENA-MCP-CONNECTOR-CONTENT-R003 Run on the scion-sdk the connector declares: bind the installed-version test.
 - [ ] T004 [US1] CONN-JENA-MCP-CONNECTOR-CONTENT-R004 Serve the surface through the package aggregator: keep the declaration module as the re-export, keep the served surface byte-identical and bind the differential test.
+- [ ] T005 [US1] CONN-JENA-MCP-CONNECTOR-CONTENT-R005 Data integration analyst agent: read RDF data for ingestion and reporting.
+- [ ] T006 [US1] CONN-JENA-MCP-CONNECTOR-CONTENT-R006 Knowledge engineer agent: query and curate RDF graphs.
+- [ ] T007 [US1] CONN-JENA-MCP-CONNECTOR-CONTENT-R007 Jena operator agent.
+- [ ] T008 [US1] CONN-JENA-MCP-CONNECTOR-CONTENT-R008 Triplestore administrator agent: keep Fuseki healthy and its datasets provisioned, backed up and compacted.

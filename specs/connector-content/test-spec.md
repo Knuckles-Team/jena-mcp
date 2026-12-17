@@ -6,6 +6,10 @@ Governing spec: [spec.md](spec.md).
 |---|---|---|---|
 | T-001 | `CONN-JENA-MCP-CONNECTOR-CONTENT-R001` | `tests/test_default_content_surfaces.py` | The listings include the packaged skills, ontology and prompts. |
 | T-002 | `CONN-JENA-MCP-CONNECTOR-CONTENT-R002` | `tests/test_ontology_extends_core.py::test_pack_declares_no_core_term` | The packaged Turtle redeclares no core class or property. |
+| T-003 | `CONN-JENA-MCP-CONNECTOR-CONTENT-R005` | `tests/test_agent_rows.py` | The prompt `jena-mcp-data-integration-analyst` has exactly one row and the row names only tools the prompt holds. |
+| T-004 | `CONN-JENA-MCP-CONNECTOR-CONTENT-R006` | `tests/test_agent_rows.py` | The prompt `jena-mcp-knowledge-engineer` has exactly one row and the row names only tools the prompt holds. |
+| T-005 | `CONN-JENA-MCP-CONNECTOR-CONTENT-R007` | `tests/test_agent_rows.py` | The prompt `jena-mcp-operator` has exactly one row and the row names only tools the prompt holds. |
+| T-006 | `CONN-JENA-MCP-CONNECTOR-CONTENT-R008` | `tests/test_agent_rows.py` | The prompt `jena-mcp-triplestore-administrator` has exactly one row and the row names only tools the prompt holds. |
 
 ## Row test entries
 

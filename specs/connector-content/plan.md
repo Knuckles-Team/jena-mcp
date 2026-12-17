@@ -53,6 +53,10 @@ The repository pre-commit hooks apply: `ruff-format`, `connector-standard`, `sec
 ## Production caller chain
 
 1. `CONN-JENA-MCP-CONNECTOR-CONTENT-R001`: console_script jena-mcp (scion_sdk.cli:serve L18) -> installed_connectors -> jena_mcp/__init__.py::connector -> scion_sdk._connector_serve.build_server (L39), which serves the packaged skills, ontology (jena_mcp/ontology/jena.ttl) and prompts.
+2. `CONN-JENA-MCP-CONNECTOR-CONTENT-R005`: MCP `prompts/list` -> `jena_mcp/prompts/jena-mcp-data-integration-analyst.json` served by the SDK from the package.
+3. `CONN-JENA-MCP-CONNECTOR-CONTENT-R006`: MCP `prompts/list` -> `jena_mcp/prompts/jena-mcp-knowledge-engineer.json` served by the SDK from the package.
+4. `CONN-JENA-MCP-CONNECTOR-CONTENT-R007`: MCP `prompts/list` -> `jena_mcp/prompts/jena-mcp-operator.json` served by the SDK from the package.
+5. `CONN-JENA-MCP-CONNECTOR-CONTENT-R008`: MCP `prompts/list` -> `jena_mcp/prompts/jena-mcp-triplestore-administrator.json` served by the SDK from the package.
 
 ## Cross-repo seams
 
