@@ -103,11 +103,15 @@ curl -s http://localhost:8000/health        # {"status":"OK"}
 
 | Var | Default | Meaning |
 |---|---|---|
+| `APACHE_JENA_URL` | _(unset)_ | Fuseki server base URL; takes precedence over `JENA_FUSEKI_URL` and `JENA_URL` |
 | `JENA_FUSEKI_URL` | `http://localhost:3030` | Fuseki server base URL (alias: `JENA_URL`) |
 | `JENA_USERNAME` | _(unset)_ | Basic-auth user id |
 | `JENA_PASSWORD` | _(unset)_ | Basic-auth password |
+| `APACHE_JENA_TOKEN` | _(unset)_ | Bearer token; takes precedence over `JENA_TOKEN` |
 | `JENA_TOKEN` | _(unset)_ | Bearer token (used in place of basic auth) |
+| `JENA_DATASET` | _(unset)_ | Dataset used when a call does not name one |
 | `JENA_TLS_PROFILE` | `system` | Named outbound TLS policy from AgentConfig |
+| `JENA_TLS_PROFILE_REF` | _(unset)_ | Runtime reference to a TLS profile, used instead of a named profile |
 | `JENATOOL` | `True` | Register the Jena tool set |
 
 Plus `HOST` / `PORT` / `TRANSPORT` for HTTP transports. A starting template is
