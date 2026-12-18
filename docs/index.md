@@ -1,16 +1,23 @@
-# jena-mcp
+# Apache Jena
 
-ecosystem — SPARQL query/update, the Graph Store Protocol, and Fuseki server
-administration exposed as typed, deterministic tools.
+Connects to an Apache Jena Fuseki server so you can run SPARQL queries, list datasets, post graphs, and start backups or compaction.
 
-!!! info "Official documentation"
-    This site is the canonical reference for `jena-mcp`, maintained alongside every
-    release.
+**Ask your agent**
 
-[![PyPI](https://img.shields.io/pypi/v/jena-mcp)](https://pypi.org/project/jena-mcp/)
-![MCP Server](https://badge.mcpx.dev?type=server 'MCP Server')
-[![License](https://img.shields.io/pypi/l/jena-mcp)](https://github.com/Knuckles-Team/jena-mcp/blob/main/LICENSE)
-[![GitHub](https://img.shields.io/badge/source-GitHub-181717?logo=github)](https://github.com/Knuckles-Team/jena-mcp)
+- Which datasets are loaded on this Jena server?
+- Which people were born after 1990 in the dataset?
+- How many triples does the current graph hold?
+
+**Use it through Arbora.** Connect your assistant once with `arbora plugin install --harness <your harness>`,
+then ask in plain words, or look for its tools with `find(intent="Apache Jena tools")`. [How to use Arbora](/use/).
+
+**Install it on its own**
+
+```
+pip install jena-mcp
+```
+
+**What needs your approval.** Anything that changes data asks first, for example `jena_backup`, `jena_compact`, `jena_create_dataset`, `jena_delete_dataset`.
 
 ## Overview
 
@@ -55,9 +62,4 @@ jena-mcp --transport streamable-http --host 0.0.0.0 --port 8000
 ```
 
 See **[Installation](installation.md)** and **[Deployment](deployment.md)** for the
-full matrix (PyPI extras, Docker image, all transports, reverse proxy, DNS, and the
-
-## Spec delivery
-
-[Spec delivery dashboard](spec-delivery/). No owned specs are recorded yet.
-Missing requirement and code mappings remain unknown.
+full matrix (PyPI extras, Docker image, all transports, reverse proxy, DNS).
