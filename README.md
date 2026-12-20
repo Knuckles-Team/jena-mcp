@@ -1,4 +1,7 @@
 # Jena Mcp
+
+[![Pages](https://img.shields.io/badge/pages-knuckles--team.github.io/jena--mcp-blue)](https://knuckles-team.github.io/jena-mcp/) [![Canopy](https://img.shields.io/badge/canopy-jena--mcp-green)](https://knuckles-team.github.io/architecture/#repo=jena-mcp) [![Org](https://img.shields.io/badge/org-knuckles--team-lightgrey)](https://knuckles-team.github.io/)
+
 ## MCP
 
 ![PyPI - Version](https://img.shields.io/pypi/v/jena-mcp)
