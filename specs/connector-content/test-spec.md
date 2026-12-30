@@ -10,7 +10,7 @@ Governing spec: [spec.md](spec.md).
 ## Row test entries
 
 - `CONN-JENA-MCP-CONNECTOR-CONTENT-R003`: `tests/test_scion_0_16.py::test_the_scion_sdk_0_16_line_is_served` — parses pyproject.toml, asserts every scion-sdk requirement holds >=0.16.0,<0.17, reads uv.lock for a resolved 0.16.x scion-sdk, and imports the SDK RefusalError the served refusals ride on.
-- `CONN-JENA-MCP-CONNECTOR-CONTENT-R004`: `tests/test_surface_aggregator.py::test_the_served_surface_is_byte_identical` (planned): the served surface reads byte-identical through the declaration module alone and through the aggregator's reachable modules.
+- `CONN-JENA-MCP-CONNECTOR-CONTENT-R004`: `tests/test_surface_aggregator.py::test_the_served_surface_is_byte_identical`: the served surface reads byte-identical through the declaration module alone and through the aggregator's reachable modules.
 
 
 ## Failure modes
